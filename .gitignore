@@ -3,6 +3,10 @@ __pycache__/
 *.py[codz]
 *$py.class
 
+# Generated Allure files
+allure-report/
+allure-results/
+
 # C extensions
 *.so
 
